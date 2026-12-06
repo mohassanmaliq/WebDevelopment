@@ -1,0 +1,60 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Hassan 2603312 Lab 10</title>
+        <style>
+        body { background-color: #eef6ff; }
+        h1, h2, h3 { font-family: Georgia, serif; }
+        table { border: 2px solid black; width: 60%; }
+    </style>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+        <h2 style="color:blue;">Registration Form</h2>
+    <form action="#" method="post" autocomplete="on">
+        <label>Your Name:</label>
+        <input type="text" name="name" placeholder="Enter your name"><br><br>
+
+        <label>Email:</label>
+        <input type="email" name="email" placeholder="Enter your email"><br><br>
+
+        <label>Password:</label>
+        <input type="password" name="password" placeholder="Enter password"><br><br>
+
+        <label>Gender:</label>
+        <input type="radio" name="gender" value="male"> Male
+        <input type="radio" name="gender" value="female"> Female
+        <input type="radio" name="gender" value="other"> Other<br><br>
+
+        <label>Hobbies:</label>
+        <input type="checkbox" name="hobby" value="gaming"> Gaming
+        <input type="checkbox" name="hobby" value="football"> Football
+        <input type="checkbox" name="hobby" value="movies"> Movies<br><br>
+
+        <button type="submit">Submit</button>
+    </form>
+        <h2>Student Records</h2>
+        <table border="1">
+        <caption><b>Student Record Table</b></caption>
+        <tr>
+            <th colspan="2">Student Info</th>
+            <th>Marks</th>
+        </tr>
+        <tr>
+            <td>Ali</td>
+            <td>101</td>
+            <td rowspan="2">90</td>
+        </tr>
+        <tr>
+            <td>Sara</td>
+            <td>102</td>
+        </tr>
+        <tr>
+            <td>Ayesha</td>
+            <td style="background-color: yellow;">103</td>
+            <td>92</td>
+        </tr>
+    </table>
+        <p style="font-size:20px;">This paragraph uses inline CSS.</p>
+</body>
+</html>
