@@ -1,8 +1,9 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
-    <title>Hassan 2603312 Lab 10</title>
-        <style>
+    <meta charset="UTF-8">
+    <title>Hassan 2603312 Lab 02</title>
+    <style>
         body { background-color: #eef6ff; }
         h1, h2, h3 { font-family: Georgia, serif; }
         table { border: 2px solid black; width: 60%; }
@@ -10,16 +11,16 @@
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
-        <h2 style="color:blue;">Registration Form</h2>
+    <h2 style="color: blue;">Registration Form</h2>
     <form action="#" method="post" autocomplete="on">
-        <label>Your Name:</label>
-        <input type="text" name="name" placeholder="Enter your name"><br><br>
+        <label for="name">Your Name:</label>
+        <input id="name" type="text" name="name" placeholder="Enter your name"><br><br>
 
-        <label>Email:</label>
-        <input type="email" name="email" placeholder="Enter your email"><br><br>
+        <label for="email">Email:</label>
+        <input id="email" type="email" name="email" placeholder="Enter your email"><br><br>
 
-        <label>Password:</label>
-        <input type="password" name="password" placeholder="Enter password"><br><br>
+        <label for="password">Password:</label>
+        <input id="password" type="password" name="password" placeholder="Enter password"><br><br>
 
         <label>Gender:</label>
         <input type="radio" name="gender" value="male"> Male
@@ -33,8 +34,9 @@
 
         <button type="submit">Submit</button>
     </form>
-        <h2>Student Records</h2>
-        <table border="1">
+
+    <h2>Student Records</h2>
+    <table border="1">
         <caption><b>Student Record Table</b></caption>
         <tr>
             <th colspan="2">Student Info</th>
@@ -55,6 +57,7 @@
             <td>92</td>
         </tr>
     </table>
-        <p style="font-size:20px;">This paragraph uses inline CSS.</p>
+
+    <p style="font-size: 20px;">This paragraph uses inline CSS.</p>
 </body>
 </html>
